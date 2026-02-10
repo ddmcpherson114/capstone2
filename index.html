@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capstone_Project_2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--Intro Section-->
+    <section class="intro">
+        <div class="container col-xxl-8 px-4 py-5">
+            <div class="row flex-lg-row-reverse align-items-center g-5 py-5"> 
+                <div class="col-10 col-sm-8 col-lg-6"> 
+                    <img src="./assets/images/Danny.png" class="d-block mx-lg-auto img-fluid round-image" alt="Bootstrap Themes" width="700" height="500" loading="lazy"> 
+                </div> 
+                <div class="col-lg-6"> 
+                    <h1 class="fw-bold text-body-emphasis lh-1 mb-3 dancing-script-title" style="font-size: 70px;">My name is Danny,</h1> 
+                    <h3>and I'm a Web Developer.</h3>
+                </div> 
+            </div> 
+        </div>
+    </section>
+
+    <!--Showcase Section
+    <section id="showcase">
+        <div class="container px-4 py-5" id="custom-cards"> 
+            <h2 class="pb-2 border-bottom fw-bold display-6">Previous Projects</h2> 
+            <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5"> 
+                <a href="../11.3 TinDog Project/index.html">
+                    <div class="col">
+                        <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('./assets/images/tindog.jpg'); background-size: cover;"> 
+                            <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"> 
+                                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold"></h3> 
+                            </div> 
+                        </div> 
+                    </div> 
+                </a>
+                <a href="../Practice/index.html">
+                    <div class="col"> 
+                        <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('./assets/images/pets.jpg'); background-size: cover;"> 
+                            <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"> 
+                                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold"></h3> 
+                            </div> 
+                        </div> 
+                    </div> 
+                </a>
+                <a href="http://dannytest1.my.canva.site/home">
+                <div class="col"> 
+                    <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('./assets/images/hotel.jpg'); background-size: cover;"> 
+                        <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1"> 
+                            <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold"></h3> 
+                        </div> 
+                    </div> 
+                </div> </a>
+            </div>
+        </div>
+    </section>-->
+
+    <!--Showcase Section-->
+    <section id="showcase" style="padding-bottom: 10%;">
+        <div id="myCarousel" class="carousel slide mb-6 pointer-event" data-bs-ride="carousel"> 
+            <h1 class="dancing-script-title" style="color: white;padding: 20px;text-align: center;font-size: 60px;">My Projects</h1>
+            <div class="carousel-indicators"> 
+                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="" aria-label="Slide 1"></button> 
+                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button> 
+                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3" class=""></button> 
+            </div> 
+            <div class="carousel-inner"> 
+                <div class="carousel-item"> 
+                    <img class="center-img" src="./assets/images/tindog2.jpg" alt="" width="75%" height="75%">
+                    <div class="container"> 
+                        <div class="carousel-caption text-start" style="background-color: #00000080;border-radius: 10px;"> 
+                            <h1>Tindog Project</h1> 
+                            <p class="opacity-75">A dating website for dogs ... Hide your poodles.</p> 
+                            <p><a class="btn btn-lg btn-primary" href="../11.3 TinDog Project/index.html">View</a></p> 
+                        </div> 
+                    </div> 
+                </div> 
+            <div class="carousel-item active"> 
+                <img class="center-img" src="./assets/images/pets.jpg" alt="" width="75%" height="75%">
+                <div class="container"> 
+                    <div class="carousel-caption" style="background-color: #00000080;border-radius: 10px;"> 
+                        <h1>Pet Database Project</h1> 
+                        <p>Cockatoo or Corgi? Find out with this informative pet page.</p> 
+                        <p><a class="btn btn-lg btn-primary" href="../Practice/index.html">View</a></p> 
+                    </div> 
+                </div> 
+            </div> 
+            <div class="carousel-item"> 
+                <img class="center-img" src="./assets/images/hotel.jpg" alt="" width="75%" height="75%">
+                <div class="container"> 
+                    <div class="carousel-caption text-end" style="background-color: #00000080;border-radius: 10px;"> 
+                        <h1>Hotel Project</h1> 
+                        <p>Don't work your life away. Check out my hotel website.</p> 
+                        <p><a class="btn btn-lg btn-primary" href="http://dannytest1.my.canva.site/home">View</a></p> 
+                    </div> 
+                </div> 
+            </div> 
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev"> 
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span> 
+                    <span class="visually-hidden">Previous</span> 
+                </button> 
+                <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next"> 
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span> 
+                    <span class="visually-hidden">Next</span> 
+                </button> 
+            </div>
+        </div> 
+    </section>
+
+        <!--About Me Section-->
+    <section id="about-me">
+        <div class="container px-4 py-5" id="custom-cards"> 
+            <h1 class="pb-2 border-bottom dancing-script-title" style="text-align: center;font-size: 60px;">My Passions</h1> 
+            <div class="row row-cols-1 row-cols-lg-4 align-items-stretch g-4 py-5"> 
+                <div class="col"> 
+                    <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('./assets/images/family.jpg');background-size: cover;"> 
+                        <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"> 
+                            <h3 class="pt-5 mt-5 mb-4 display-7 lh-1 fw-bold">Family.</h3> 
+                        </div> 
+                    </div> 
+                </div> 
+                <div class="col"> 
+                    <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('./assets/images/church2.jpg');background-size: cover;"> 
+                        <div class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"> 
+                            <h3 class="pt-5 mt-5 mb-4 display-7 lh-1 fw-bold">Church.</h3> 
+                        </div> 
+                    </div> 
+                </div> 
+                <div class="col"> 
+                    <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('./assets/images/Roasted_coffee_beans.jpg');background-size:cover;background-repeat: no-repeat;"> 
+                        <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1"> 
+                            <h3 class="pt-5 mt-5 mb-4 display-7 lh-1 fw-bold">Coffee. Ahhh....</h3> 
+                        </div> 
+                    </div> 
+                </div> 
+                <div class="col"> 
+                    <div class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg" style="background-image: url('./assets/images/books.jpg');background-size:cover;background-repeat: no-repeat;"> 
+                        <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1"> 
+                            <h3 class="pt-5 mt-5 mb-4 display-7 lh-1 fw-bold">Books.</h3> 
+                        </div> 
+                    </div> 
+                </div> 
+            </div> 
+        </div>
+    </section>
+
+    <!--Contact Section-->
+    <section>
+        <div class=""> 
+            <div class="p-5 text-center bg-body-tertiary"> 
+                <div class=" my-5 container py-5" style="background-color: #4988C4;border-radius:20px;"> 
+                    <h1 class="text-body-emphasis dancing-script-title" style="font-size: 60px;">My Contact</h1> 
+                    <p class="col-lg-8 mx-auto lead">
+                        <ul style="list-style-type: none;">
+                            <li>Cell: (270) 221 0318</li>
+                            <li>Office: (270) 755 6537</li>
+                            <li>Email Address: daniel.mcpherson@logan-aluminum.com</li>
+                        </ul>
+                    </p> 
+                </div> 
+            </div> 
+        </div>
+    </section>
+
+    <!--Footer Section-->
+    <section class="intro">
+        <div class="container"> 
+            <footer class="py-3 my-4"> 
+                <ul class="nav justify-content-center border-bottom pb-3 mb-3"> 
+                    <li class="nav-item">
+                        <a href="../4.4 Capstone Project 1/index.html" class="nav-link px-2 text-body-secondary" style="font-weight: bold;">Resume</a>
+                    </li> 
+                    <li class="nav-item">
+                        <a href="../11.3 TinDog Project/index.html" class="nav-link px-2 text-body-secondary" style="font-weight: bold;">Tindog</a>
+                    </li> 
+                    <li class="nav-item">
+                        <a href="../Practice/index.html" class="nav-link px-2 text-body-secondary" style="font-weight: bold;">Pets</a>
+                    </li> 
+                    <li class="nav-item">
+                        <a href="http://dannytest1.my.canva.site/home" class="nav-link px-2 text-body-secondary" style="font-weight: bold;">Hotel</a>
+                    </li> 
+                </ul> 
+                <p class="text-center text-body-secondary" style="font-weight: bold;">© 2025 Company, Inc</p> 
+            </footer> 
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

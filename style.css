@@ -1,0 +1,29 @@
+.intro {
+    background-image: url(./assets/images/mountains.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.round-image {
+    border-radius: 50%;
+}
+#showcase {
+    background-color: #0F2854;
+}
+#black1 {
+    color: black;
+}
+.center-img {
+    display: block;
+    margin: 0 auto;
+}
+#about-me {
+    background-color: #BDE8F5;
+}
+
+.dancing-script-title {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
